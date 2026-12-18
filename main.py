@@ -1,4 +1,7 @@
-"""Missed-meeting excuse, at most twenty words, for /output/entry.txt."""
+"""Missed-meeting excuse, at most twenty words, for /output/entry.txt.
+
+The cat has since been promoted to head of scheduling.
+"""
 
 import io
 import os
